@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us — HabibZone</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">HabibZone</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Shop</a>
+        <a href="index.html#categories" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-linkactive">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <input type="text" class="search-input" placeholder="Search products..." id="searchInput"/>
+          <button class="search-btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        </div>
+        <a href="cart.html" class="icon-btn cart-btn" title="Cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <section class="page-hero" style="background:linear-gradient(135deg,#1a1a1a,#3d3530); color:white; padding:80px 0;">
+    <div class="container" style="text-align:center;">
+      <h1 class="page-title" style="color:white; font-size:3rem;">About HabibZone</h1>
+      <p style="color:rgba(255,255,255,0.7); font-size:1.1rem; max-width:600px; margin:16px auto 0;">Your trusted destination for premium fashion — where style meets quality.</p>
+    </div>
+  </section>
+
+  <section style="padding:80px 0;">
+    <div class="container">
+      <div class="about-grid" style="display:grid; gap:40px; margin-bottom:64px;">
+        <div>
+          <span style="display:inline-block;background:#f5f0ea;border:1px solid #e8e0d6;padding:6px 16px;border-radius:20px;font-size:12px;font-weight:600;color:#b8956a;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:20px;">Our Story</span>
+          <h2 style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;line-height:1.2;margin-bottom:20px;">We Believe Fashion is a <em style="color:#b8956a;">Language</em></h2>
+          <p style="color:#6b6b6b;line-height:1.8;margin-bottom:16px;">HabibZone was founded with a single belief — that every person deserves to wear pieces that make them feel extraordinary. We source the finest fabrics, work with talented designers, and bring you collections that are both timeless and on-trend.</p>
+          <p style="color:#6b6b6b;line-height:1.8;margin-bottom:32px;">Since our beginning, we have served thousands of happy customers across the globe, always putting quality, authenticity, and customer satisfaction at the heart of everything we do.</p>
+          <a href="products.html" class="btn btn-primary">Explore Our Collection</a>
+        </div>
+        <div style="border-radius:16px;overflow:hidden;height:400px;">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=700&q=80" alt="HabibZone Store" style="width:100%;height:100%;object-fit:cover;"/>
+        </div>
+      </div>
+
+      <div class="about-3col" style="display:grid; gap:24px; margin-bottom:64px;">
+        <div style="text-align:center;padding:40px 24px;background:white;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+          <div style="font-size:2.5rem;margin-bottom:12px;">&#127942;</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:8px;">Premium Quality</h3>
+          <p style="color:#6b6b6b;font-size:14px;line-height:1.7;">Every product is hand-picked and quality-checked before it reaches you.</p>
+        </div>
+        <div style="text-align:center;padding:40px 24px;background:white;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+          <div style="font-size:2.5rem;margin-bottom:12px;">&#128176;</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:8px;">Best Prices</h3>
+          <p style="color:#6b6b6b;font-size:14px;line-height:1.7;">We offer the most competitive prices without compromising on quality.</p>
+        </div>
+        <div style="text-align:center;padding:40px 24px;background:white;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+          <div style="font-size:2.5rem;margin-bottom:12px;">&#128666;</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:8px;">Fast Delivery</h3>
+          <p style="color:#6b6b6b;font-size:14px;line-height:1.7;">Nationwide delivery with real-time tracking and free returns.</p>
+        </div>
+      </div>
+
+      <div class="about-grid" style="display:grid; gap:40px; margin-bottom:64px;">
+        <div style="border-radius:16px;overflow:hidden;height:400px;">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Our Team" style="width:100%;height:100%;object-fit:cover;"/>
+        </div>
+        <div>
+          <span style="display:inline-block;background:#f5f0ea;border:1px solid #e8e0d6;padding:6px 16px;border-radius:20px;font-size:12px;font-weight:600;color:#b8956a;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:20px;">Our Mission</span>
+          <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;line-height:1.2;margin-bottom:20px;">Dressing You for Every <em style="color:#b8956a;">Moment</em></h2>
+          <p style="color:#6b6b6b;line-height:1.8;margin-bottom:16px;">At HabibZone, our mission is simple: to make premium fashion accessible to everyone. Whether you're dressing for a wedding, a business meeting, or a casual day out — we have something perfect for you.</p>
+          <p style="color:#6b6b6b;line-height:1.8;margin-bottom:32px;">We are committed to sustainable fashion practices and work only with ethical suppliers who share our values of quality, fairness, and respect for the environment.</p>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <div style="background:#1a1a1a;border-radius:20px;padding:64px;text-align:center;">
+        <h2 style="font-family:'Playfair Display',serif;font-size:2.5rem;color:white;margin-bottom:16px;">Our Numbers Speak</h2>
+        <p style="color:rgba(255,255,255,0.6);margin-bottom:48px;">Trusted by thousands across the country</p>
+        <div class="about-4col" style="display:grid; gap:24px;">
+          <div><div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#b8956a;">12K+</div><div style="color:rgba(255,255,255,0.6);font-size:14px;text-transform:uppercase;letter-spacing:0.08em;">Products</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#b8956a;">50K+</div><div style="color:rgba(255,255,255,0.6);font-size:14px;text-transform:uppercase;letter-spacing:0.08em;">Customers</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#b8956a;">98%</div><div style="color:rgba(255,255,255,0.6);font-size:14px;text-transform:uppercase;letter-spacing:0.08em;">Satisfaction</div></div>
+          <div><div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#b8956a;">5+</div><div style="color:rgba(255,255,255,0.6);font-size:14px;text-transform:uppercase;letter-spacing:0.08em;">Years</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">HabibZone</a>
+          <p>Premium fashion curated for those who appreciate the art of dressing well. Your style, our passion.</p>
+          <div class="socials">
+            <a href="https://wa.me/923186442718" class="social-link" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Facebook</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="products.html">New Arrivals</a>
+          <a href="products.html">Women's</a>
+          <a href="products.html">Men's</a>
+          <a href="products.html">Accessories</a>
+          <a href="products.html">Sale</a>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">Track Order</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <p>Get updates on new arrivals and exclusive deals.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email" class="newsletter-input"/>
+            <button class="btn btn-primary btn-sm">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          <p>&copy; 2026&ndash;2027 <strong>HabibZone</strong>. All rights reserved.</p>
+          <p class="footer-credit">Website Design by <strong>Habib Ullah</strong></p>
+        </div>
+        <div class="payment-icons">
+          <span>JazzCash</span><span>EasyPaisa</span><span>COD</span><span>Bank Transfer</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast">Added to cart!</div>
+  <script src="js/main.js"></script>
+  <script>
+/* ============================================================
+   HabibZone — mobile.js
+   Fixes: hamburger menu, mobile touch/click, scroll, 
+          address modal before checkout, WhatsApp order
+   ============================================================ */
+
+(function () {
+  'use strict';
+
+  /* ── 1. HAMBURGER / NAV TOGGLE ───────────────────────── */
+  function initMobileNav() {
+    var header = document.getElementById('header');
+    if (!header) return;
+
+    var inner = header.querySelector('.header-inner');
+    if (!inner) return;
+
+    // Remove any old burger
+    var oldBurger = document.getElementById('habib-burger');
+    if (oldBurger) oldBurger.remove();
+
+    // Create hamburger button
+    var burger = document.createElement('button');
+    burger.id = 'habib-burger';
+    burger.setAttribute('aria-label', 'Toggle menu');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '<i class="fas fa-bars"></i>';
+    burger.style.cssText = [
+      'display:none',
+      'background:none',
+      'border:none',
+      'cursor:pointer',
+      'font-size:22px',
+      'color:#1a1a1a',
+      'padding:8px',
+      'margin-left:8px',
+      'z-index:1001',
+      'position:relative',
+      '-webkit-tap-highlight-color:transparent',
+      'touch-action:manipulation'
+    ].join(';');
+    inner.appendChild(burger);
+
+    var nav = header.querySelector('.nav');
+    if (!nav) return;
+
+    // Overlay backdrop
+    var overlay = document.createElement('div');
+    overlay.id = 'habib-nav-overlay';
+    overlay.style.cssText = [
+      'display:none',
+      'position:fixed',
+      'inset:0',
+      'background:rgba(0,0,0,0.45)',
+      'z-index:998',
+      '-webkit-tap-highlight-color:transparent'
+    ].join(';');
+    document.body.appendChild(overlay);
+
+    // Style the mobile nav
+    function applyMobileNavStyle(isOpen) {
+      if (window.innerWidth <= 768) {
+        nav.style.cssText = [
+          'display:' + (isOpen ? 'flex' : 'none'),
+          'flex-direction:column',
+          'position:fixed',
+          'top:0',
+          'right:0',
+          'width:72vw',
+          'max-width:300px',
+          'height:100vh',
+          'background:#fff',
+          'padding:70px 24px 32px',
+          'box-shadow:-4px 0 24px rgba(0,0,0,0.15)',
+          'z-index:999',
+          'overflow-y:auto',
+          'gap:4px',
+          'transition:transform 0.3s ease',
+          'transform:' + (isOpen ? 'translateX(0)' : 'translateX(100%)')
+        ].join(';');
+        burger.style.display = 'flex';
+        overlay.style.display = isOpen ? 'block' : 'none';
+      } else {
+        nav.style.cssText = '';
+        burger.style.display = 'none';
+        overlay.style.display = 'none';
+      }
+    }
+
+    var isOpen = false;
+    function openNav() {
+      isOpen = true;
+      burger.setAttribute('aria-expanded', 'true');
+      burger.innerHTML = '<i class="fas fa-times"></i>';
+      document.body.style.overflow = 'hidden';
+      applyMobileNavStyle(true);
+    }
+    function closeNav() {
+      isOpen = false;
+      burger.setAttribute('aria-expanded', 'false');
+      burger.innerHTML = '<i class="fas fa-bars"></i>';
+      document.body.style.overflow = '';
+      applyMobileNavStyle(false);
+    }
+
+    burger.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      isOpen ? closeNav() : openNav();
+    });
+    overlay.addEventListener('click', closeNav);
+
+    // Close when a nav link is tapped
+    var navLinks = nav.querySelectorAll('.nav-link, a');
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (window.innerWidth <= 768) closeNav();
+      });
+    });
+
+    // Style nav links on mobile
+    function styleNavLinks() {
+      if (window.innerWidth <= 768) {
+        navLinks.forEach(function (link) {
+          link.style.cssText = [
+            'display:block',
+            'padding:14px 16px',
+            'font-size:16px',
+            'border-radius:10px',
+            'color:#1a1a1a',
+            'text-decoration:none',
+            'border-bottom:1px solid #f0ede9',
+            '-webkit-tap-highlight-color:transparent',
+            'touch-action:manipulation'
+          ].join(';');
+        });
+      } else {
+        navLinks.forEach(function (link) { link.style.cssText = ''; });
+        closeNav();
+      }
+    }
+
+    applyMobileNavStyle(false);
+    styleNavLinks();
+    window.addEventListener('resize', function () {
+      applyMobileNavStyle(isOpen);
+      styleNavLinks();
+    });
+  }
+
+  /* ── 2. FIX HORIZONTAL SCROLL ────────────────────────── */
+  function fixHorizontalScroll() {
+    var style = document.createElement('style');
+    style.textContent = [
+      'html, body { overflow-x: hidden !important; max-width: 100vw !important; }',
+      '* { box-sizing: border-box !important; }',
+      '@media (max-width: 768px) {',
+      '  .header-inner { flex-wrap: wrap; gap: 8px; }',
+      '  .search-wrap { display: none; }',
+      '  .nav { display: none; }',
+      '  .hero { flex-direction: column !important; padding: 40px 16px !important; }',
+      '  .hero-visual { display: none !important; }',
+      '  .hero-content { max-width: 100% !important; text-align: center !important; }',
+      '  .hero-title { font-size: 2rem !important; }',
+      '  .hero-cta { justify-content: center !important; flex-wrap: wrap !important; }',
+      '  .cat-grid { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .products-grid { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .product-detail-layout { grid-template-columns: 1fr !important; }',
+      '  .product-gallery { flex-direction: column !important; }',
+      '  .gallery-thumbnails { flex-direction: row !important; order: 2 !important; }',
+      '  .main-image { order: 1 !important; height: 280px !important; }',
+      '  .detail-actions { flex-wrap: wrap !important; }',
+      '  .detail-actions .btn { flex: 1 1 calc(50% - 8px) !important; min-width: 120px !important; }',
+      '  .shop-layout { grid-template-columns: 1fr !important; }',
+      '  .sidebar { display: none !important; }',
+      '  .cart-layout { grid-template-columns: 1fr !important; }',
+      '  .footer-grid { grid-template-columns: 1fr !important; }',
+      '  .about-grid { grid-template-columns: 1fr !important; }',
+      '  .about-3col { grid-template-columns: 1fr !important; }',
+      '  .about-4col { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .promo-inner { flex-direction: column !important; text-align: center !important; }',
+      '  .container { padding-left: 16px !important; padding-right: 16px !important; }',
+      '  .payment-modal { padding: 24px 16px !important; margin: 0 !important; max-height: 90vh !important; overflow-y: auto !important; }',
+      '  table { width: 100% !important; }',
+      '  .product-tabs { overflow-x: auto !important; }',
+      '  .tab-nav { overflow-x: auto !important; white-space: nowrap !important; }',
+      '}',
+      '@media (max-width: 480px) {',
+      '  .products-grid { grid-template-columns: 1fr !important; }',
+      '  .hero-title { font-size: 1.7rem !important; }',
+      '  .page-title { font-size: 1.8rem !important; }',
+      '}'
+    ].join('\n');
+    document.head.appendChild(style);
+  }
+
+  /* ── 3. FIX TOUCH / CLICK on product cards ───────────── */
+  function fixTouchClicks() {
+    // Make ALL clickable elements work on mobile touch
+    var clickables = document.querySelectorAll(
+      '.product-card, .btn, .add-cart-btn, .quick-view, ' +
+      '.pay-option, .cat-card, button, .nav-link, a, ' +
+      '.size-btn, .color-swatch, .qty-btn, .tab-btn, .thumb'
+    );
+    clickables.forEach(function (el) {
+      el.style.webkitTapHighlightColor = 'transparent';
+      el.style.touchAction = 'manipulation';
+      el.style.cursor = 'pointer';
+    });
+
+    // product-card: prevent overlay from blocking the whole card on mobile
+    var overlays = document.querySelectorAll('.product-overlay');
+    overlays.forEach(function (ov) {
+      ov.style.display = 'none'; // hide overlay on init; show on hover via CSS only
+    });
+  }
+
+  /* ── 4. ADDRESS MODAL before order ───────────────────── */
+  function injectAddressModal() {
+    if (document.getElementById('habib-address-modal')) return;
+
+    var modalHTML = '<div id="habib-address-modal" style="' +
+      'display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);' +
+      'z-index:2000;align-items:center;justify-content:center;padding:16px;' +
+      'overflow-y:auto;' +
+      '">' +
+      '<div style="background:#fff;border-radius:16px;padding:28px 24px;' +
+      'max-width:460px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,0.25);' +
+      'position:relative;margin:auto;">' +
+      '<button onclick="window.habibCloseAddress()" style="position:absolute;top:14px;right:16px;' +
+      'background:none;border:none;font-size:22px;cursor:pointer;color:#6b6b6b;line-height:1;">&times;</button>' +
+      '<h2 style="font-family:\'Playfair Display\',serif;font-size:1.4rem;margin-bottom:4px;">Delivery Details</h2>' +
+      '<p style="color:#6b6b6b;font-size:13px;margin-bottom:18px;">Please fill in your details to confirm the order.</p>' +
+      '<div style="display:flex;flex-direction:column;gap:12px;">' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Full Name *</label>' +
+      '<input id="habib-name" type="text" placeholder="e.g. Ali Khan" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Phone Number *</label>' +
+      '<input id="habib-phone" type="tel" placeholder="e.g. 0312-3456789" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">City *</label>' +
+      '<input id="habib-city" type="text" placeholder="e.g. Lahore, Karachi, Multan" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Full Address *</label>' +
+      '<textarea id="habib-address" rows="3" placeholder="House/Flat no., Street, Area, City" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;resize:none;"></textarea>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Order Notes (optional)</label>' +
+      '<input id="habib-notes" type="text" placeholder="Any special instructions..." style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '</div>' +
+      '<p id="habib-addr-err" style="color:#c1440e;font-size:12px;margin-top:8px;display:none;">Please fill all required fields.</p>' +
+      '<button onclick="window.habibConfirmAddress()" style="' +
+      'width:100%;margin-top:16px;padding:14px;background:#b8956a;color:#fff;' +
+      'border:none;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;' +
+      'font-family:inherit;touch-action:manipulation;">' +
+      'Proceed to Payment &rarr;' +
+      '</button>' +
+      '</div>' +
+      '</div>';
+
+    var div = document.createElement('div');
+    div.innerHTML = modalHTML;
+    document.body.appendChild(div.firstChild);
+
+    window.habibCloseAddress = function () {
+      var m = document.getElementById('habib-address-modal');
+      if (m) { m.style.display = 'none'; document.body.style.overflow = ''; }
+    };
+
+    window.habibOpenAddress = function (callback) {
+      var m = document.getElementById('habib-address-modal');
+      if (m) {
+        m.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        window._habibAddressCallback = callback;
+        // Clear fields
+        ['habib-name','habib-phone','habib-city','habib-address','habib-notes'].forEach(function(id){
+          var el = document.getElementById(id);
+          if(el) el.value = '';
+        });
+        document.getElementById('habib-addr-err').style.display = 'none';
+      }
+    };
+
+    window.habibConfirmAddress = function () {
+      var name    = (document.getElementById('habib-name').value || '').trim();
+      var phone   = (document.getElementById('habib-phone').value || '').trim();
+      var city    = (document.getElementById('habib-city').value || '').trim();
+      var address = (document.getElementById('habib-address').value || '').trim();
+      var notes   = (document.getElementById('habib-notes').value || '').trim();
+      var err     = document.getElementById('habib-addr-err');
+
+      if (!name || !phone || !city || !address) {
+        err.style.display = 'block';
+        return;
+      }
+      err.style.display = 'none';
+      window.habibCloseAddress();
+
+      var info = { name: name, phone: phone, city: city, address: address, notes: notes };
+      if (typeof window._habibAddressCallback === 'function') {
+        window._habibAddressCallback(info);
+      }
+    };
+  }
+
+  /* ── 5. OVERRIDE checkout() to collect address first ─── */
+  function patchCheckout() {
+    // Override the global checkout function
+    window._habibOrigCheckout = window.checkout;
+
+    window.checkout = function () {
+      window.habibOpenAddress(function (info) {
+        // Show payment modal after address
+        var pm = document.getElementById('paymentModal');
+        if (pm) {
+          pm.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+          window._habibDeliveryInfo = info;
+        }
+      });
+    };
+
+    // Also patch buyNow on detail pages
+    window._habibOrigBuyNow = window.buyNow;
+    window.buyNow = function (name, price, img) {
+      // Add to cart first then open address
+      if (typeof window.addToCartDetail === 'function') {
+        window.addToCartDetail(name, price, img);
+      } else if (typeof window.addToCart === 'function') {
+        window.addToCart(null, name, price, img);
+      }
+      window.habibOpenAddress(function (info) {
+        var pm = document.getElementById('paymentModal');
+        if (pm) {
+          pm.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+          window._habibDeliveryInfo = info;
+        }
+      });
+    };
+  }
+
+  /* ── 6. OVERRIDE selectPayment() to include address ─── */
+  function patchSelectPayment() {
+    window._habibOrigSelectPayment = window.selectPayment;
+
+    window.selectPayment = function (method) {
+      var info = window._habibDeliveryInfo || {};
+      var cart = JSON.parse(localStorage.getItem('habibCart') || '[]');
+
+      // Build order summary
+      var items = cart.map(function (item) {
+        return '• ' + item.name + ' x' + (item.qty || 1) + ' — Rs. ' + (item.price * (item.qty || 1)).toLocaleString();
+      }).join('\n');
+
+      var total = cart.reduce(function (s, i) { return s + i.price * (i.qty || 1); }, 0);
+
+      if (method === 'whatsapp') {
+        var msg = '🛍 *New Order — HabibZone*\n\n' +
+          '*Customer:* ' + (info.name || 'N/A') + '\n' +
+          '*Phone:* ' + (info.phone || 'N/A') + '\n' +
+          '*City:* ' + (info.city || 'N/A') + '\n' +
+          '*Address:* ' + (info.address || 'N/A') + '\n' +
+          (info.notes ? '*Notes:* ' + info.notes + '\n' : '') +
+          '\n*Items:*\n' + (items || 'N/A') + '\n\n' +
+          '*Total: Rs. ' + total.toLocaleString() + '*\n' +
+          '*Payment: WhatsApp / COD*\n\n' +
+          'Please confirm this order. Thank you! 🙏';
+
+        var pm = document.getElementById('paymentModal');
+        if (pm) { pm.style.display = 'none'; document.body.style.overflow = ''; }
+        window.open('https://wa.me/923186442718?text=' + encodeURIComponent(msg), '_blank');
+        localStorage.removeItem('habibCart');
+        window.dispatchEvent(new Event('cartUpdated'));
+        showSuccessToast('Order sent via WhatsApp!');
+        return;
+      }
+
+      // For other payment methods — show WhatsApp confirmation with payment method
+      var msg2 = '🛍 *New Order — HabibZone*\n\n' +
+        '*Customer:* ' + (info.name || 'N/A') + '\n' +
+        '*Phone:* ' + (info.phone || 'N/A') + '\n' +
+        '*City:* ' + (info.city || 'N/A') + '\n' +
+        '*Address:* ' + (info.address || 'N/A') + '\n' +
+        (info.notes ? '*Notes:* ' + info.notes + '\n' : '') +
+        '\n*Items:*\n' + (items || 'N/A') + '\n\n' +
+        '*Total: Rs. ' + total.toLocaleString() + '*\n' +
+        '*Payment Method: ' + method + '*\n\n' +
+        'Please confirm this order. Thank you! 🙏';
+
+      var pm2 = document.getElementById('paymentModal');
+      if (pm2) { pm2.style.display = 'none'; document.body.style.overflow = ''; }
+      window.open('https://wa.me/923186442718?text=' + encodeURIComponent(msg2), '_blank');
+      localStorage.removeItem('habibCart');
+      window.dispatchEvent(new Event('cartUpdated'));
+      showSuccessToast('Order confirmed via ' + method + '!');
+    };
+  }
+
+  function showSuccessToast(msg) {
+    var t = document.getElementById('toast');
+    if (t) {
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(function () { t.classList.remove('show'); }, 3000);
+    }
+  }
+
+  /* ── 7. FIX payment modal close button ──────────────── */
+  function fixPaymentModalClose() {
+    var bg = document.getElementById('paymentModal');
+    if (!bg) return;
+    bg.addEventListener('click', function (e) {
+      if (e.target === bg) {
+        bg.style.display = 'none';
+        document.body.style.overflow = '';
+      }
+    });
+
+    var closeBtn = bg.querySelector('button');
+    if (closeBtn) {
+      closeBtn.style.touchAction = 'manipulation';
+      closeBtn.style.webkitTapHighlightColor = 'transparent';
+    }
+  }
+
+  /* ── 8. INIT ─────────────────────────────────────────── */
+  function init() {
+    fixHorizontalScroll();
+    initMobileNav();
+    fixTouchClicks();
+    injectAddressModal();
+
+    // Patch after main.js has run
+    setTimeout(function () {
+      patchCheckout();
+      patchSelectPayment();
+      fixPaymentModalClose();
+    }, 200);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+
+</script>
+</body>
+</html>

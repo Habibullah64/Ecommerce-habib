@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Men Leather Weekender Bag — HabibZone</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    .payment-modal-bg{position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:1000;display:none;align-items:center;justify-content:center;padding:16px;}
+    .payment-modal{background:#fff;border-radius:16px;padding:32px;max-width:440px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,0.2);}
+    .pay-option{display:flex;align-items:center;gap:14px;padding:14px;border:2px solid #e8e0d6;border-radius:10px;cursor:pointer;transition:all 0.2s;margin-bottom:10px;background:#faf8f5;}
+    .pay-option:hover{border-color:#b8956a;background:#fdf9f5;}
+    .pay-icon{width:46px;height:46px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+    .pay-label{font-weight:700;font-size:14px;}
+    .pay-desc{font-size:11px;color:#6b6b6b;margin-top:1px;}
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">HabibZone</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Shop</a>
+        <a href="index.html#categories" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <input type="text" class="search-input" placeholder="Search products..." id="searchInput"/>
+          <button class="search-btn" onclick="if(document.getElementById('searchInput').value){localStorage.setItem('habibSearch',document.getElementById('searchInput').value);window.location.href='products.html';}">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </div>
+        <a href="cart.html" class="icon-btn cart-btn" title="Cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <a href="products.html">Shop</a> / <span>Men Leather Weekender Bag</span></div>
+    </div>
+  </div>
+
+  <section class="product-detail-section">
+    <div class="container">
+      <div class="product-detail-layout">
+
+        <div class="product-gallery">
+          <div class="gallery-thumbnails">
+            <div class="thumb active" onclick="setMainImg(this,'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80')"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=150&q=80" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"/></div>
+            <div class="thumb" onclick="setMainImg(this,'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80')"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=150&q=80" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"/></div>
+            <div class="thumb" onclick="setMainImg(this,'https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=800&q=80')"><img src="https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=150&q=80" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"/></div>
+            <div class="thumb" onclick="setMainImg(this,'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80')"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=150&q=80" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"/></div>
+          </div>
+          <div class="main-image" id="mainImage">
+            <img id="mainImageImg" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80" alt="Men Leather Weekender Bag" style="width:100%;height:100%;object-fit:cover;transition:opacity 0.2s,transform 0.4s;"/>
+            <div class="zoom-hint"><i class="fas fa-search-plus"></i> Zoom</div>
+          </div>
+        </div>
+
+        <div class="product-detail-info">
+          <div class="detail-badge">&#10022; HabibZone</div>
+          <h1 class="detail-title">Men Leather Weekender Bag</h1>
+          <p class="detail-brand">By <strong>Roam & Co.</strong></p>
+
+          <div class="detail-rating">
+            <span class="stars-lg">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+            <span class="rating-count">4.0 (45 reviews)</span>
+            <a href="#reviews" class="write-review">Write a Review</a>
+          </div>
+
+          <div class="detail-price">
+            <span class="price-main">Rs. 8,500</span>
+            
+            
+          </div>
+
+          <p class="detail-desc">Spacious genuine leather weekender bag for men. Ideal for short trips, gym, and business travel. Features separate shoe compartment and laptop sleeve.</p>
+
+          <div class="option-group">
+            <label class="option-label">Size</label>
+            <div class="size-options">
+              <button class="size-btn active" onclick="selectSize(this)">One Size</button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label class="option-label">Color: <span id="colorName">Dark Brown</span></label>
+            <div class="color-options">
+              <button class="color-swatch active" style="background:#3e2723;" onclick="selectColor(this,'Dark Brown')" title="Dark Brown"></button>
+              <button class="color-swatch" style="background:#c4813a;" onclick="selectColor(this,'Tan')" title="Tan"></button>
+              <button class="color-swatch" style="background:#2c2c2c;" onclick="selectColor(this,'Black')" title="Black"></button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label class="option-label">Quantity</label>
+            <div class="qty-wrap">
+              <button class="qty-btn" onclick="changeQty(-1)">&#8722;</button>
+              <span class="qty-val" id="qtyVal">1</span>
+              <button class="qty-btn" onclick="changeQty(1)">&#43;</button>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <button class="btn btn-primary btn-lg" style="flex:1;" onclick="addToCartDetail('Men Leather Weekender Bag',8500,'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=100&q=80')">Add to Cart</button>
+            <button class="btn btn-outline btn-lg" style="flex:1;" onclick="buyNow('Men Leather Weekender Bag',8500,'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=100&q=80')">Buy Now</button>
+            <button class="icon-btn wishlist-icon" onclick="toggleWishlist(this)" title="Wishlist">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+
+          <div class="shipping-info">
+            <div class="ship-item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>FREE delivery on orders above Rs. 3,000</span></div>
+            <div class="ship-item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg><span>7-day easy returns</span></div>
+            <div class="ship-item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>100% authentic & quality-checked</span></div>
+            <div class="ship-item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><span>JazzCash &bull; EasyPaisa &bull; COD &bull; Bank Transfer</span></div>
+          </div>
+
+          <div class="product-meta">
+            <span><strong>SKU:</strong> HBZ-MEN-012</span>
+            <span><strong>Category:</strong> <a href="products.html">Men</a></span>
+            <span><strong>Material:</strong> Full-Grain Leather</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABS -->
+      <div class="product-tabs">
+        <div class="tab-nav">
+          <button class="tab-btn active" onclick="showTab(this,'description')">Description</button>
+          <button class="tab-btn" onclick="showTab(this,'details')">Details &amp; Care</button>
+          <button class="tab-btn" onclick="showTab(this,'reviews')">Reviews (45)</button>
+          <button class="tab-btn" onclick="showTab(this,'shipping')">Shipping &amp; Payment</button>
+        </div>
+
+        <div class="tab-content active" id="tab-description">
+          <h3>About this Product</h3>
+          <p>Spacious genuine leather weekender bag for men. Ideal for short trips, gym, and business travel. Features separate shoe compartment and laptop sleeve.</p>
+          <ul class="feature-list">
+            <li>Full-grain leather</li>
+            <li>Laptop sleeve (15 inch)</li>
+            <li>Shoe compartment</li>
+            <li>Adjustable shoulder strap</li>
+            <li>YKK zippers</li>
+          </ul>
+        </div>
+
+        <div class="tab-content" id="tab-details">
+          <h3>Product Details</h3>
+          <table class="detail-table">
+            <tr><td>Material</td><td>Full-Grain Leather</td></tr>
+            <tr><td>Brand</td><td>Roam & Co.</td></tr>
+            <tr><td>SKU</td><td>HBZ-MEN-012</td></tr>
+            <tr><td>Category</td><td>Men</td></tr>
+          </table>
+          <h3 style="margin-top:1.5rem;">Care Instructions</h3>
+          <ul class="feature-list">
+            <li>Read the care label before washing</li>
+            <li>Machine wash or hand wash — as per care label</li>
+            <li>Do not dry in direct sunlight</li>
+            <li>Place a cloth over fabric when ironing</li>
+          </ul>
+        </div>
+
+        <div class="tab-content" id="tab-reviews">
+          <div class="reviews-header">
+            <div class="reviews-summary">
+              <div class="big-rating">4.0</div>
+              <div class="rating-bars">
+                <div class="rating-bar"><span>5&#9733;</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span>Most</span></div>
+                <div class="rating-bar"><span>4&#9733;</span><div class="bar"><div class="bar-fill" style="width:15%"></div></div></div>
+                <div class="rating-bar"><span>3&#9733;</span><div class="bar"><div class="bar-fill" style="width:5%"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="reviews-list" id="reviews">
+            <div class="review-card">
+              <div class="review-top"><div class="reviewer-avatar">A</div><div><strong>Ahmed K.</strong><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div><span class="review-date">March 2026</span></div>
+              <p class="review-text">Excellent quality! Fast delivery and neat packaging. Will definitely order again.</p>
+              <span class="verified">&#10003; Verified Purchase</span>
+            </div>
+            <div class="review-card">
+              <div class="review-top"><div class="reviewer-avatar">F</div><div><strong>Fatima R.</strong><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div><span class="review-date">February 2026</span></div>
+              <p class="review-text">Exactly as shown in the pictures. Very reasonable price. HabibZone is a great store!</p>
+              <span class="verified">&#10003; Verified Purchase</span>
+            </div>
+          </div>
+          <div class="review-form-wrap">
+            <h3>Write a Review</h3>
+            <div class="star-rating-input">
+              <span>Your Rating:</span>
+              <div class="stars-input">
+                <span class="star-inp" onclick="setRating(1)">&#9733;</span>
+                <span class="star-inp" onclick="setRating(2)">&#9733;</span>
+                <span class="star-inp" onclick="setRating(3)">&#9733;</span>
+                <span class="star-inp" onclick="setRating(4)">&#9733;</span>
+                <span class="star-inp" onclick="setRating(5)">&#9733;</span>
+              </div>
+            </div>
+            <input type="text" class="review-input" placeholder="Your name" id="reviewName"/>
+            <textarea class="review-textarea" placeholder="Share your experience..." id="reviewText" rows="4"></textarea>
+            <button class="btn btn-primary" onclick="submitReview()">Submit Review</button>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-shipping">
+          <h3>Shipping &amp; Payment</h3>
+          <table class="detail-table">
+            <tr><td>Standard Delivery</td><td>3&ndash;5 working days</td></tr>
+            <tr><td>Free Delivery</td><td>On orders above Rs. 3,000</td></tr>
+            <tr><td>Express Delivery</td><td>1&ndash;2 working days — Rs. 250</td></tr>
+            <tr><td>Cash on Delivery</td><td>Available all over Pakistan</td></tr>
+            <tr><td>JazzCash</td><td>Instant payment accepted</td></tr>
+            <tr><td>EasyPaisa</td><td>Instant payment accepted</td></tr>
+            <tr><td>Bank Transfer</td><td>Details shared after order confirmation</td></tr>
+          </table>
+          <div style="margin-top:20px;padding:16px;background:#f5f0ea;border-radius:10px;">
+            <p style="font-size:13px;color:#6b6b6b;margin-bottom:12px;">Any questions? Contact us:</p>
+            <a href="https://wa.me/923186442718" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:white;padding:10px 20px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;"><i class="fab fa-whatsapp"></i> WhatsApp: +923186442718</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RELATED -->
+      <div class="related-section">
+        <h2 class="section-title">You May Also Like</h2>
+        <div class="products-grid">
+        <div class="product-card" data-cat="women" data-price="4500" onclick="location.href='detail-lawn-embroidered-suit.html'">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80" alt="Lawn Embroidered Suit" loading="lazy"/>
+            <div class="product-overlay"><button class="quick-view" onclick="event.stopPropagation();location.href='detail-lawn-embroidered-suit.html'">Quick View</button></div>
+          </div>
+          <div class="product-info"><h4>Lawn Embroidered Suit</h4><p class="product-brand">HabibZone Studio</p>
+            <div class="product-footer">
+              <span class="price">Rs. 4,500</span>
+              <button class="add-cart-btn" onclick="event.stopPropagation();addToCart(this,'Lawn Embroidered Suit',4500,'https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=100&q=80')">&plus; Cart</button>
+            </div>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(87)</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-cat="footwear" data-price="3200" onclick="location.href='detail-minimal-sneakers.html'">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Premium White Sneakers" loading="lazy"/>
+            <div class="product-overlay"><button class="quick-view" onclick="event.stopPropagation();location.href='detail-minimal-sneakers.html'">Quick View</button></div>
+          </div>
+          <div class="product-info"><h4>Premium White Sneakers</h4><p class="product-brand">Stride Co.</p>
+            <div class="product-footer">
+              <span class="price">Rs. 3,200</span>
+              <button class="add-cart-btn" onclick="event.stopPropagation();addToCart(this,'Premium White Sneakers',3200,'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=100&q=80')">&plus; Cart</button>
+            </div>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(87)</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-cat="accessories" data-price="7500" onclick="location.href='detail-leather-tote-bag.html'">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Premium Leather Tote Bag" loading="lazy"/>
+            <div class="product-overlay"><button class="quick-view" onclick="event.stopPropagation();location.href='detail-leather-tote-bag.html'">Quick View</button></div>
+          </div>
+          <div class="product-info"><h4>Premium Leather Tote Bag</h4><p class="product-brand">Craft & Co.</p>
+            <div class="product-footer">
+              <span class="price">Rs. 7,500</span>
+              <button class="add-cart-btn" onclick="event.stopPropagation();addToCart(this,'Premium Leather Tote Bag',7500,'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=100&q=80')">&plus; Cart</button>
+            </div>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(29)</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-cat="jewellery" data-price="1800" onclick="location.href='detail-gold-ring-set.html'">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Gold Plated Ring Set" loading="lazy"/>
+            <div class="product-overlay"><button class="quick-view" onclick="event.stopPropagation();location.href='detail-gold-ring-set.html'">Quick View</button></div>
+          </div>
+          <div class="product-info"><h4>Gold Plated Ring Set</h4><p class="product-brand">Jewel House</p>
+            <div class="product-footer">
+              <span class="price">Rs. 1,800</span>
+              <button class="add-cart-btn" onclick="event.stopPropagation();addToCart(this,'Gold Plated Ring Set',1800,'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=100&q=80')">&plus; Cart</button>
+            </div>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(14)</span></div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PAYMENT MODAL -->
+  <div class="payment-modal-bg" id="paymentModal">
+    <div class="payment-modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+        <h2 style="font-family:'Playfair Display',serif;font-size:1.5rem;">Payment Method</h2>
+        <button onclick="closePaymentModal()" style="background:none;border:none;font-size:24px;cursor:pointer;color:#6b6b6b;">&times;</button>
+      </div>
+      <p style="color:#6b6b6b;font-size:13px;margin-bottom:20px;">Choose your preferred payment method</p>
+      <div class="pay-option" onclick="selectPayment('JazzCash')"><div class="pay-icon" style="background:#e8f5e9;"><i class="fas fa-mobile-alt"></i></div><div><div class="pay-label">JazzCash</div><div class="pay-desc">Instant payment from mobile account</div></div></div>
+      <div class="pay-option" onclick="selectPayment('EasyPaisa')"><div class="pay-icon" style="background:#e3f2fd;"><i class="fas fa-credit-card"></i></div><div><div class="pay-label">EasyPaisa</div><div class="pay-desc">Telenor EasyPaisa account</div></div></div>
+      <div class="pay-option" onclick="selectPayment('COD')"><div class="pay-icon" style="background:#fff8e1;"><i class="fas fa-hand-holding-usd"></i></div><div><div class="pay-label">Cash on Delivery</div><div class="pay-desc">Pay cash on delivery</div></div></div>
+      <div class="pay-option" onclick="selectPayment('Bank Transfer')"><div class="pay-icon" style="background:#fce4ec;"><i class="fas fa-university"></i></div><div><div class="pay-label">Bank Transfer</div><div class="pay-desc">Direct bank transfer</div></div></div>
+      <div class="pay-option" onclick="selectPayment('whatsapp')"><div class="pay-icon" style="background:#e8f5e9;"><i class="fab fa-whatsapp"></i></div><div><div class="pay-label">Order via WhatsApp</div><div class="pay-desc">Send order details on WhatsApp</div></div></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">HabibZone</a>
+          <p>Premium Pakistani fashion for every occasion.</p>
+          <div class="socials"><a href="https://wa.me/923186442718" class="social-link" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="#" class="social-link">Instagram</a><a href="#" class="social-link">Facebook</a></div>
+        </div>
+        <div class="footer-col"><h4>Shop</h4><a href="products.html">New Arrivals</a><a href="products.html">Women's</a><a href="products.html">Men's</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="#">FAQ</a><a href="#">Returns</a><a href="contact.html">Contact</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="#">Privacy</a></div>
+        <div class="footer-col"><h4>Newsletter</h4><p>Get updates on new arrivals and exclusive deals.</p><div class="newsletter-form"><input type="email" placeholder="Email" class="newsletter-input"/><button class="btn btn-primary btn-sm">Subscribe</button></div></div>
+      </div>
+      <div class="footer-bottom">
+        <div><p>&copy; 2026&ndash;2027 <strong>HabibZone</strong>. All rights reserved.</p><p class="footer-credit">Website Design by <strong>Habib Ullah</strong></p></div>
+        <div class="payment-icons"><span>JazzCash</span><span>EasyPaisa</span><span>COD</span><span>Bank Transfer</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Added to cart!</div>
+  <script src="js/main.js"></script>
+  <script src="js/detail.js"></script>
+  <script>
+/* ============================================================
+   HabibZone — mobile.js
+   Fixes: hamburger menu, mobile touch/click, scroll, 
+          address modal before checkout, WhatsApp order
+   ============================================================ */
+
+(function () {
+  'use strict';
+
+  /* ── 1. HAMBURGER / NAV TOGGLE ───────────────────────── */
+  function initMobileNav() {
+    var header = document.getElementById('header');
+    if (!header) return;
+
+    var inner = header.querySelector('.header-inner');
+    if (!inner) return;
+
+    // Remove any old burger
+    var oldBurger = document.getElementById('habib-burger');
+    if (oldBurger) oldBurger.remove();
+
+    // Create hamburger button
+    var burger = document.createElement('button');
+    burger.id = 'habib-burger';
+    burger.setAttribute('aria-label', 'Toggle menu');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.innerHTML = '<i class="fas fa-bars"></i>';
+    burger.style.cssText = [
+      'display:none',
+      'background:none',
+      'border:none',
+      'cursor:pointer',
+      'font-size:22px',
+      'color:#1a1a1a',
+      'padding:8px',
+      'margin-left:8px',
+      'z-index:1001',
+      'position:relative',
+      '-webkit-tap-highlight-color:transparent',
+      'touch-action:manipulation'
+    ].join(';');
+    inner.appendChild(burger);
+
+    var nav = header.querySelector('.nav');
+    if (!nav) return;
+
+    // Overlay backdrop
+    var overlay = document.createElement('div');
+    overlay.id = 'habib-nav-overlay';
+    overlay.style.cssText = [
+      'display:none',
+      'position:fixed',
+      'inset:0',
+      'background:rgba(0,0,0,0.45)',
+      'z-index:998',
+      '-webkit-tap-highlight-color:transparent'
+    ].join(';');
+    document.body.appendChild(overlay);
+
+    // Style the mobile nav
+    function applyMobileNavStyle(isOpen) {
+      if (window.innerWidth <= 768) {
+        nav.style.cssText = [
+          'display:' + (isOpen ? 'flex' : 'none'),
+          'flex-direction:column',
+          'position:fixed',
+          'top:0',
+          'right:0',
+          'width:72vw',
+          'max-width:300px',
+          'height:100vh',
+          'background:#fff',
+          'padding:70px 24px 32px',
+          'box-shadow:-4px 0 24px rgba(0,0,0,0.15)',
+          'z-index:999',
+          'overflow-y:auto',
+          'gap:4px',
+          'transition:transform 0.3s ease',
+          'transform:' + (isOpen ? 'translateX(0)' : 'translateX(100%)')
+        ].join(';');
+        burger.style.display = 'flex';
+        overlay.style.display = isOpen ? 'block' : 'none';
+      } else {
+        nav.style.cssText = '';
+        burger.style.display = 'none';
+        overlay.style.display = 'none';
+      }
+    }
+
+    var isOpen = false;
+    function openNav() {
+      isOpen = true;
+      burger.setAttribute('aria-expanded', 'true');
+      burger.innerHTML = '<i class="fas fa-times"></i>';
+      document.body.style.overflow = 'hidden';
+      applyMobileNavStyle(true);
+    }
+    function closeNav() {
+      isOpen = false;
+      burger.setAttribute('aria-expanded', 'false');
+      burger.innerHTML = '<i class="fas fa-bars"></i>';
+      document.body.style.overflow = '';
+      applyMobileNavStyle(false);
+    }
+
+    burger.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      isOpen ? closeNav() : openNav();
+    });
+    overlay.addEventListener('click', closeNav);
+
+    // Close when a nav link is tapped
+    var navLinks = nav.querySelectorAll('.nav-link, a');
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (window.innerWidth <= 768) closeNav();
+      });
+    });
+
+    // Style nav links on mobile
+    function styleNavLinks() {
+      if (window.innerWidth <= 768) {
+        navLinks.forEach(function (link) {
+          link.style.cssText = [
+            'display:block',
+            'padding:14px 16px',
+            'font-size:16px',
+            'border-radius:10px',
+            'color:#1a1a1a',
+            'text-decoration:none',
+            'border-bottom:1px solid #f0ede9',
+            '-webkit-tap-highlight-color:transparent',
+            'touch-action:manipulation'
+          ].join(';');
+        });
+      } else {
+        navLinks.forEach(function (link) { link.style.cssText = ''; });
+        closeNav();
+      }
+    }
+
+    applyMobileNavStyle(false);
+    styleNavLinks();
+    window.addEventListener('resize', function () {
+      applyMobileNavStyle(isOpen);
+      styleNavLinks();
+    });
+  }
+
+  /* ── 2. FIX HORIZONTAL SCROLL ────────────────────────── */
+  function fixHorizontalScroll() {
+    var style = document.createElement('style');
+    style.textContent = [
+      'html, body { overflow-x: hidden !important; max-width: 100vw !important; }',
+      '* { box-sizing: border-box !important; }',
+      '@media (max-width: 768px) {',
+      '  .header-inner { flex-wrap: wrap; gap: 8px; }',
+      '  .search-wrap { display: none; }',
+      '  .nav { display: none; }',
+      '  .hero { flex-direction: column !important; padding: 40px 16px !important; }',
+      '  .hero-visual { display: none !important; }',
+      '  .hero-content { max-width: 100% !important; text-align: center !important; }',
+      '  .hero-title { font-size: 2rem !important; }',
+      '  .hero-cta { justify-content: center !important; flex-wrap: wrap !important; }',
+      '  .cat-grid { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .products-grid { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .product-detail-layout { grid-template-columns: 1fr !important; }',
+      '  .product-gallery { flex-direction: column !important; }',
+      '  .gallery-thumbnails { flex-direction: row !important; order: 2 !important; }',
+      '  .main-image { order: 1 !important; height: 280px !important; }',
+      '  .detail-actions { flex-wrap: wrap !important; }',
+      '  .detail-actions .btn { flex: 1 1 calc(50% - 8px) !important; min-width: 120px !important; }',
+      '  .shop-layout { grid-template-columns: 1fr !important; }',
+      '  .sidebar { display: none !important; }',
+      '  .cart-layout { grid-template-columns: 1fr !important; }',
+      '  .footer-grid { grid-template-columns: 1fr !important; }',
+      '  .about-grid { grid-template-columns: 1fr !important; }',
+      '  .about-3col { grid-template-columns: 1fr !important; }',
+      '  .about-4col { grid-template-columns: repeat(2, 1fr) !important; }',
+      '  .promo-inner { flex-direction: column !important; text-align: center !important; }',
+      '  .container { padding-left: 16px !important; padding-right: 16px !important; }',
+      '  .payment-modal { padding: 24px 16px !important; margin: 0 !important; max-height: 90vh !important; overflow-y: auto !important; }',
+      '  table { width: 100% !important; }',
+      '  .product-tabs { overflow-x: auto !important; }',
+      '  .tab-nav { overflow-x: auto !important; white-space: nowrap !important; }',
+      '}',
+      '@media (max-width: 480px) {',
+      '  .products-grid { grid-template-columns: 1fr !important; }',
+      '  .hero-title { font-size: 1.7rem !important; }',
+      '  .page-title { font-size: 1.8rem !important; }',
+      '}'
+    ].join('\n');
+    document.head.appendChild(style);
+  }
+
+  /* ── 3. FIX TOUCH / CLICK on product cards ───────────── */
+  function fixTouchClicks() {
+    // Make ALL clickable elements work on mobile touch
+    var clickables = document.querySelectorAll(
+      '.product-card, .btn, .add-cart-btn, .quick-view, ' +
+      '.pay-option, .cat-card, button, .nav-link, a, ' +
+      '.size-btn, .color-swatch, .qty-btn, .tab-btn, .thumb'
+    );
+    clickables.forEach(function (el) {
+      el.style.webkitTapHighlightColor = 'transparent';
+      el.style.touchAction = 'manipulation';
+      el.style.cursor = 'pointer';
+    });
+
+    // product-card: prevent overlay from blocking the whole card on mobile
+    var overlays = document.querySelectorAll('.product-overlay');
+    overlays.forEach(function (ov) {
+      ov.style.display = 'none'; // hide overlay on init; show on hover via CSS only
+    });
+  }
+
+  /* ── 4. ADDRESS MODAL before order ───────────────────── */
+  function injectAddressModal() {
+    if (document.getElementById('habib-address-modal')) return;
+
+    var modalHTML = '<div id="habib-address-modal" style="' +
+      'display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);' +
+      'z-index:2000;align-items:center;justify-content:center;padding:16px;' +
+      'overflow-y:auto;' +
+      '">' +
+      '<div style="background:#fff;border-radius:16px;padding:28px 24px;' +
+      'max-width:460px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,0.25);' +
+      'position:relative;margin:auto;">' +
+      '<button onclick="window.habibCloseAddress()" style="position:absolute;top:14px;right:16px;' +
+      'background:none;border:none;font-size:22px;cursor:pointer;color:#6b6b6b;line-height:1;">&times;</button>' +
+      '<h2 style="font-family:\'Playfair Display\',serif;font-size:1.4rem;margin-bottom:4px;">Delivery Details</h2>' +
+      '<p style="color:#6b6b6b;font-size:13px;margin-bottom:18px;">Please fill in your details to confirm the order.</p>' +
+      '<div style="display:flex;flex-direction:column;gap:12px;">' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Full Name *</label>' +
+      '<input id="habib-name" type="text" placeholder="e.g. Ali Khan" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Phone Number *</label>' +
+      '<input id="habib-phone" type="tel" placeholder="e.g. 0312-3456789" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">City *</label>' +
+      '<input id="habib-city" type="text" placeholder="e.g. Lahore, Karachi, Multan" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Full Address *</label>' +
+      '<textarea id="habib-address" rows="3" placeholder="House/Flat no., Street, Area, City" style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;resize:none;"></textarea>' +
+      '</div>' +
+      '<div>' +
+      '<label style="font-size:12px;font-weight:600;color:#444;display:block;margin-bottom:4px;">Order Notes (optional)</label>' +
+      '<input id="habib-notes" type="text" placeholder="Any special instructions..." style="' +
+      'width:100%;padding:11px 14px;border:1.5px solid #e0d8d0;border-radius:8px;' +
+      'font-size:14px;font-family:inherit;outline:none;"/>' +
+      '</div>' +
+      '</div>' +
+      '<p id="habib-addr-err" style="color:#c1440e;font-size:12px;margin-top:8px;display:none;">Please fill all required fields.</p>' +
+      '<button onclick="window.habibConfirmAddress()" style="' +
+      'width:100%;margin-top:16px;padding:14px;background:#b8956a;color:#fff;' +
+      'border:none;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;' +
+      'font-family:inherit;touch-action:manipulation;">' +
+      'Proceed to Payment &rarr;' +
+      '</button>' +
+      '</div>' +
+      '</div>';
+
+    var div = document.createElement('div');
+    div.innerHTML = modalHTML;
+    document.body.appendChild(div.firstChild);
+
+    window.habibCloseAddress = function () {
+      var m = document.getElementById('habib-address-modal');
+      if (m) { m.style.display = 'none'; document.body.style.overflow = ''; }
+    };
+
+    window.habibOpenAddress = function (callback) {
+      var m = document.getElementById('habib-address-modal');
+      if (m) {
+        m.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        window._habibAddressCallback = callback;
+        // Clear fields
+        ['habib-name','habib-phone','habib-city','habib-address','habib-notes'].forEach(function(id){
+          var el = document.getElementById(id);
+          if(el) el.value = '';
+        });
+        document.getElementById('habib-addr-err').style.display = 'none';
+      }
+    };
+
+    window.habibConfirmAddress = function () {
+      var name    = (document.getElementById('habib-name').value || '').trim();
+      var phone   = (document.getElementById('habib-phone').value || '').trim();
+      var city    = (document.getElementById('habib-city').value || '').trim();
+      var address = (document.getElementById('habib-address').value || '').trim();
+      var notes   = (document.getElementById('habib-notes').value || '').trim();
+      var err     = document.getElementById('habib-addr-err');
+
+      if (!name || !phone || !city || !address) {
+        err.style.display = 'block';
+        return;
+      }
+      err.style.display = 'none';
+      window.habibCloseAddress();
+
+      var info = { name: name, phone: phone, city: city, address: address, notes: notes };
+      if (typeof window._habibAddressCallback === 'function') {
+        window._habibAddressCallback(info);
+      }
+    };
+  }
+
+  /* ── 5. OVERRIDE checkout() to collect address first ─── */
+  function patchCheckout() {
+    // Override the global checkout function
+    window._habibOrigCheckout = window.checkout;
+
+    window.checkout = function () {
+      window.habibOpenAddress(function (info) {
+        // Show payment modal after address
+        var pm = document.getElementById('paymentModal');
+        if (pm) {
+          pm.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+          window._habibDeliveryInfo = info;
+        }
+      });
+    };
+
+    // Also patch buyNow on detail pages
+    window._habibOrigBuyNow = window.buyNow;
+    window.buyNow = function (name, price, img) {
+      // Add to cart first then open address
+      if (typeof window.addToCartDetail === 'function') {
+        window.addToCartDetail(name, price, img);
+      } else if (typeof window.addToCart === 'function') {
+        window.addToCart(null, name, price, img);
+      }
+      window.habibOpenAddress(function (info) {
+        var pm = document.getElementById('paymentModal');
+        if (pm) {
+          pm.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+          window._habibDeliveryInfo = info;
+        }
+      });
+    };
+  }
+
+  /* ── 6. OVERRIDE selectPayment() to include address ─── */
+  function patchSelectPayment() {
+    window._habibOrigSelectPayment = window.selectPayment;
+
+    window.selectPayment = function (method) {
+      var info = window._habibDeliveryInfo || {};
+      var cart = JSON.parse(localStorage.getItem('habibCart') || '[]');
+
+      // Build order summary
+      var items = cart.map(function (item) {
+        return '• ' + item.name + ' x' + (item.qty || 1) + ' — Rs. ' + (item.price * (item.qty || 1)).toLocaleString();
+      }).join('\n');
+
+      var total = cart.reduce(function (s, i) { return s + i.price * (i.qty || 1); }, 0);
+
+      if (method === 'whatsapp') {
+        var msg = '🛍 *New Order — HabibZone*\n\n' +
+          '*Customer:* ' + (info.name || 'N/A') + '\n' +
+          '*Phone:* ' + (info.phone || 'N/A') + '\n' +
+          '*City:* ' + (info.city || 'N/A') + '\n' +
+          '*Address:* ' + (info.address || 'N/A') + '\n' +
+          (info.notes ? '*Notes:* ' + info.notes + '\n' : '') +
+          '\n*Items:*\n' + (items || 'N/A') + '\n\n' +
+          '*Total: Rs. ' + total.toLocaleString() + '*\n' +
+          '*Payment: WhatsApp / COD*\n\n' +
+          'Please confirm this order. Thank you! 🙏';
+
+        var pm = document.getElementById('paymentModal');
+        if (pm) { pm.style.display = 'none'; document.body.style.overflow = ''; }
+        window.open('https://wa.me/923186442718?text=' + encodeURIComponent(msg), '_blank');
+        localStorage.removeItem('habibCart');
+        window.dispatchEvent(new Event('cartUpdated'));
+        showSuccessToast('Order sent via WhatsApp!');
+        return;
+      }
+
+      // For other payment methods — show WhatsApp confirmation with payment method
+      var msg2 = '🛍 *New Order — HabibZone*\n\n' +
+        '*Customer:* ' + (info.name || 'N/A') + '\n' +
+        '*Phone:* ' + (info.phone || 'N/A') + '\n' +
+        '*City:* ' + (info.city || 'N/A') + '\n' +
+        '*Address:* ' + (info.address || 'N/A') + '\n' +
+        (info.notes ? '*Notes:* ' + info.notes + '\n' : '') +
+        '\n*Items:*\n' + (items || 'N/A') + '\n\n' +
+        '*Total: Rs. ' + total.toLocaleString() + '*\n' +
+        '*Payment Method: ' + method + '*\n\n' +
+        'Please confirm this order. Thank you! 🙏';
+
+      var pm2 = document.getElementById('paymentModal');
+      if (pm2) { pm2.style.display = 'none'; document.body.style.overflow = ''; }
+      window.open('https://wa.me/923186442718?text=' + encodeURIComponent(msg2), '_blank');
+      localStorage.removeItem('habibCart');
+      window.dispatchEvent(new Event('cartUpdated'));
+      showSuccessToast('Order confirmed via ' + method + '!');
+    };
+  }
+
+  function showSuccessToast(msg) {
+    var t = document.getElementById('toast');
+    if (t) {
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(function () { t.classList.remove('show'); }, 3000);
+    }
+  }
+
+  /* ── 7. FIX payment modal close button ──────────────── */
+  function fixPaymentModalClose() {
+    var bg = document.getElementById('paymentModal');
+    if (!bg) return;
+    bg.addEventListener('click', function (e) {
+      if (e.target === bg) {
+        bg.style.display = 'none';
+        document.body.style.overflow = '';
+      }
+    });
+
+    var closeBtn = bg.querySelector('button');
+    if (closeBtn) {
+      closeBtn.style.touchAction = 'manipulation';
+      closeBtn.style.webkitTapHighlightColor = 'transparent';
+    }
+  }
+
+  /* ── 8. INIT ─────────────────────────────────────────── */
+  function init() {
+    fixHorizontalScroll();
+    initMobileNav();
+    fixTouchClicks();
+    injectAddressModal();
+
+    // Patch after main.js has run
+    setTimeout(function () {
+      patchCheckout();
+      patchSelectPayment();
+      fixPaymentModalClose();
+    }, 200);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+
+</script>
+</body>
+</html>
